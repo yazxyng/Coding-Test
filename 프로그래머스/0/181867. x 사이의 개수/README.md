@@ -1,14 +1,14 @@
 # [level 0] x 사이의 개수 - 181867 
 
-[문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/181867?language=java) 
+[문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/181867) 
 
 ### 성능 요약
 
-메모리: 80.3 MB, 시간: 4.35 ms
+메모리: 12.4 MB, 시간: 1.10 ms, 언어: Python3
 
 ### 구분
 
-코딩테스트 연습 > 코딩 기초 트레이닝
+코딩테스트 연습 > 코딩 기초 트레이닝
 
 ### 채점결과
 
@@ -16,7 +16,7 @@
 
 ### 제출 일자
 
-2026년 06월 11일 18:29:31
+2026년 12월 01일 23:53:50
 
 ### 문제 설명
 
