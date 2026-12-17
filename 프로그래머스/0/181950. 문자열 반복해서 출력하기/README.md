@@ -4,11 +4,11 @@
 
 ### 성능 요약
 
-메모리: 74.1 MB, 시간: 208.69 ms
+메모리: 41.7 MB, 시간: 33.90 ms, 언어: JavaScript
 
 ### 구분
 
-코딩테스트 연습 > 코딩 기초 트레이닝
+코딩테스트 연습 > 코딩 기초 트레이닝
 
 ### 채점결과
 
@@ -16,31 +16,6 @@
 
 ### 제출 일자
 
-2026년 04월 01일 21:05:12
-
-### 문제 설명
-
-<p>문자열 <code>str</code>과 정수 <code>n</code>이 주어집니다.<br>
-<code>str</code>이 <code>n</code>번 반복된 문자열을 만들어 출력하는 코드를 작성해 보세요.</p>
-
-<hr>
-
-<h5>제한사항</h5>
-
-<ul>
-<li>1 ≤ <code>str</code>의 길이 ≤ 10</li>
-<li>1 ≤ <code>n</code> ≤ 5</li>
-</ul>
-
-<hr>
-
-<h5>입출력 예</h5>
-
-<p>입력 #1</p>
-<div class="highlight"><pre class="codehilite"><code>string 5
-</code></pre></div>
-<p>출력 #1</p>
-<div class="highlight"><pre class="codehilite"><code>stringstringstringstringstring
-</code></pre></div>
+2026년 12월 18일 08:38:43
 
 > 출처: 프로그래머스 코딩 테스트 연습, https://school.programmers.co.kr/learn/challenges
